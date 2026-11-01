@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Horizontal project banner: SVG vector graphic (`docs/assets/banner.svg`) with glowing court geometry and network player nodes, plus a widescreen artwork (`docs/assets/banner.png`), embedded in `README.md` alongside updated test suite (178/178) and report word count (4,425/5,000) metrics.
+- Report Part A (Introduction, Problem and Motivation) from the draft by Shivam Kumar, condensed to about 355 words so that the whole report, with the open PRs, stays under the 5,000 word ceiling: the paragraphs listing H1 to H8 became one pointer to Section 5, and the prior-work and rationale paragraphs were shortened.
 
 - `sensitivity` module: H1, H3 and H4 rerun with retirements dropped, walkovers kept, or carpet merged with hard courts, with the seed and permutations of `hypotheses`; the baseline must reproduce `hypothesis_tests.csv`. Outputs `results/tables/sensitivity_*.csv`, `tab_sensitivity.tex`, new paragraph and Table 3 in the report. Tests in `tests/test_sensitivity.py`.
 - `source_check` module and `fig_sources`: agreement of tennis-data.co.uk with Michieli network 1 on loser-winner pairs and on the wins of players whose career lies in the common window. Tests in `tests/test_source_check.py`.
