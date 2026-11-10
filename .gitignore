@@ -56,9 +56,11 @@ note_private/
 
 # OS and editors
 .DS_Store
+._*
 Thumbs.db
 desktop.ini
 .idea/
 .vscode/*
 !.vscode/settings.json
 *.log
+
