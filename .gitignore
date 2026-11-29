@@ -64,3 +64,19 @@ desktop.ini
 !.vscode/settings.json
 *.log
 
+
+# Local tooling and assistant configuration stays out of the repository
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.cursorrules
+.cursor/
+.claude/
+.agents/
+.codex/
+.copilot/
+.github/copilot-instructions.md
+.github/workflows/gemini-pr-review.yml
+.ignore
+docs/knowledge_base/
+.slim/
